@@ -1,0 +1,51 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for the xlsx/libname data the original reads */
+5          libname score ".";
+NOTE: Library SCORE assigned path=..
+6          data score.scoredata1;
+7            length name $10 gender $1 class $1;
+8            input name $ gender $ class $ score1 score2 score3;
+9            AverageScore = mean(score1, score2, score3);
+10           datalines;
+21         ;
+22         run;
+
+NOTE: The data set SCORE.SCOREDATA1 has 10 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23
+24         /*Producing Multiple Tables in a Single PROC TABULATE Step
+25         You can produce multiple tables in a single PROC TABULATE step.
+26         However, you cannot change how a variable is used or defined in the middle of the step.
+27         In other words, the variables in the CLASS or VAR statements are defined only once for all TABLE statements
+28         in the PROC TABULATE step.
+29         If you need to change how a variable is used or defined
+30         for different TABLE statements, then you must place the TABLE statements, and define the variables,
+31         in multiple PROC TABULATE steps. */
+32
+33         libname score ".";
+NOTE: Library SCORE assigned path=..
+34         libname myfmts "." ;
+NOTE: Library MYFMTS assigned path=..
+35         options fmtsearch=(myfmts);
+NOTE: Option FMTSEARCH changed to MYFMTS.
+36
+37         Proc tabulate data =score.scoredata1;
+38         title 'multiple tables in one Proc tabulate';
+39         class class GENDER ; /*categorical data*/
+40         var score1 score2 score3; /*score variables are analysis variables*/
+41         table class, score1*mean;
+42         table gender, score2*mean;
+43         table class, gender, score3*mean;
+44         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

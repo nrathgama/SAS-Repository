@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_tabulate_multiple_tables",
+  "source_file": "proc tabulate_5.multiple tables.sas",
+  "source_blob_sha": "05f0f1c15a6122f848a7bd28873cc5d2d4708233",
+  "source_commit": "adb346b41c113d5412886c302dc9a8918e4d15af",
+  "notes": "Original script with the xlsx import / libname paths replaced by inline sample rows; all analysis steps unchanged."
+}

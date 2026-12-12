@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_tabulate_denominator_pctn",
+  "source_file": "proc tabulate_14.calculate % using denominator definition.sas",
+  "source_blob_sha": "a18e9a1c7790f98d980ce3b4a112c5653c156a28",
+  "source_commit": "adb346b41c113d5412886c302dc9a8918e4d15af",
+  "notes": "Original script with the xlsx import / libname paths replaced by inline sample rows; all analysis steps unchanged."
+}

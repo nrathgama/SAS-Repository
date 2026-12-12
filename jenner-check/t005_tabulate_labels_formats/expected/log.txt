@@ -1,0 +1,63 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for the xlsx/libname data the original reads */
+5          libname score ".";
+NOTE: Library SCORE assigned path=..
+6          data score.scoredata1;
+7            length name $10 gender $1 class $1;
+8            input name $ gender $ class $ score1 score2 score3;
+9            AverageScore = mean(score1, score2, score3);
+10           datalines;
+21         ;
+22         run;
+
+NOTE: The data set SCORE.SCOREDATA1 has 10 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23
+24         /*Defining Labels
+25         You can add your own labels to a summary table or remove headings from a summary table
+26         by assigning labels to variables in the TABLE statement.
+27         Simply follow the variable with an equal sign (=) followed by either the desired label
+28         or by a blank space in quotation marks.
+29         A blank space in quotation marks removes the heading from the summary table. */
+30
+31         libname score ".";
+NOTE: Library SCORE assigned path=..
+32         libname myfmts "." ;
+NOTE: Library MYFMTS assigned path=..
+33         options fmtsearch=(myfmts);
+NOTE: Option FMTSEARCH changed to MYFMTS.
+34
+35         Proc tabulate data =score.scoredata1;
+36         class Class GENDER ;
+37         var AverageScore;
+38         table class*gender ALL, AverageScore* (mean*format = 4.1 N Max Min) ;
+39         run; /*for comparision*/
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+40
+41         Proc tabulate data =score.scoredata1;
+42         class Class GENDER ;
+43         var AverageScore;
+44         table class = 'student class' *gender ALL = 'Summary',
+45
+46         AverageScore = 'Score information' *
+47         (mean = 'Average Score' *format = 4.1
+48          N = 'Num of Students'
+49         Max = 'Maxim of Student Average Score' *format = 4.1
+50         Min = 'Minum of Student Average Score' *format = 4.1) ;
+51         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

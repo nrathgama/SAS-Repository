@@ -1,0 +1,126 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for the xlsx/libname data the original reads */
+5          libname score ".";
+NOTE: Library SCORE assigned path=..
+6
+7          data scoredata0;
+8            length name $10 gender $1 class $1;
+9            input name $ gender $ class $ score1 score2 score3;
+10           datalines;
+21         ;
+22         run;
+
+NOTE: The data set WORK.SCOREDATA0 has 10 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23
+24         /*Identifying Missing Values for Class Variables
+25
+26         You can identify missing values for class variables with the MISSING option. By default,
+27         if an observation contains a missing value for any class variable, that observation is
+28         excluded from all tables.
+29
+30         The MISSING option creates a separate category in the summary table for missing values.
+31         It can be used with the PROC TABULATE statement or the CLASS statement. */
+32
+33
+34         libname score ".";
+NOTE: Library SCORE assigned path=..
+35         libname myfmts "." ;
+NOTE: Library MYFMTS assigned path=..
+36         options fmtsearch=(myfmts);
+NOTE: Option FMTSEARCH changed to MYFMTS.
+37         PROC FORMAT library = myfmts;
+38            VALUE $genderf 	'm' = 'Male'
+39                         	'f' = 'Female';
+40            VALUE asgroup    0-<60 = 'F'
+41            					60-<70 = 'D'
+42            					70-<80 = 'C'
+43            					80-<90 = 'B'
+44            					90-High = 'A'
+45            					Other = 'Missing';
+46         run;
+NOTE: Format $GENDERF has been output.
+NOTE: Format ASGROUP has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47         data score.scoredata2;
+48         set scoredata0;
+49            label name = 'Student Name'
+50            		 Score1 = 'Math Score'
+51                  Score2 = 'Science Score'
+52                  Score3 = 'English Score';
+53             TotalScore = sum (score1, score2, score3);
+54         	AverageScore = mean (score1, score2, score3);
+55         	Grade = AverageScore;
+56         	FORMAT gender $genderf. Grade asgroup.;
+57         run;
+
+NOTE: There were 10 observations read from the data set WORK.SCOREDATA0.
+NOTE: The data set SCORE.SCOREDATA2 has 10 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+58
+59         /*If you specify the MISSING option in the PROC TABULATE statement, the procedure considers
+60         missing values as valid levels for all class variables*/
+61
+62         Proc tabulate data =score.scoredata2 missing;
+63         class Class GENDER ;
+64         var AverageScore;
+65         table class*gender, AverageScore*mean;
+66         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+67
+68         Proc tabulate data =score.scoredata2 ;
+69         class Class GENDER ;
+70         var AverageScore;
+71         table class*gender, AverageScore*mean;
+72         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+73
+74         /*If you specify the MISSING option in a CLASS statement, PROC TABULATE considers missing values
+75         as valid levels for the class variable(s) that are specified in that CLASS statement*/
+76
+77         Proc tabulate data =score.scoredata2;
+78         class Class / missing;
+79         class GENDER ;
+80         var AverageScore;
+81         table class*gender, AverageScore*mean;
+82         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+83
+84         Proc tabulate data =score.scoredata2 ;
+85         class Class;
+86         class GENDER ;
+87         var AverageScore;
+88         table class*gender, AverageScore*mean;
+89         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-12T15:43:33.159871Z",
+  "_captured_run_id": "r_d1546f7248e346ca9281ab0d753a7e9f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROCEDURE TABULATE used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
