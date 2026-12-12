@@ -1,0 +1,38 @@
+                                             4th Grade Fund Raised by Class      15:43 Saturday, December 12, 2026     1
+                                                 Produced on 01JAN2020
+
+                        student                    student                   student      fund
+                         class                       name      student id     gender      raised
+
+                        a                            Amy          A101          f          12.50
+                                                     Ben          A102          m           8.00
+                                                     Cara         A103          f          15.25
+                                                     Dev          A104          m          10.00
+                                                     Eli          A105          m           6.50
+                                                     Fay          A106          f           9.00
+                        -----------------------                                          -------
+                        Total Fund Raised                                                  61.25
+
+                        b                            Gus          B201          m          11.00
+                                                     Hana         B202          f          14.50
+                                                     Ian          B203          m           7.00
+                                                     Jo           B204          f          13.00
+                                                     Kai          B205          m           5.50
+                                                     Lia          B206          f          10.75
+                        -----------------------                                          -------
+                        Total Fund Raised                                                  61.75
+
+                        c                            Max          C301          m           9.50
+                                                     Nia          C302          f          12.00
+                                                     Oz           C303          m           8.25
+                                                     Pia          C304          f          16.00
+                                                     Quin         C305          m           7.75
+                                                     Ria          C306          f          11.50
+                        -----------------------                                          -------
+                        Total Fund Raised                                                  65.00
+                        =======================                                          =======
+                        Grand Total Fund Raised                                           188.00
+
+
+                                                      CCS Fun Run
+                                            SCHOOL CONFIDENTIAL INFORMATION

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_tabulate_labels_formats",
+  "source_file": "proc tabulate_12.defining tables.sas",
+  "source_blob_sha": "a5666622d21205ab4916d1a972812602083e1ef5",
+  "source_commit": "adb346b41c113d5412886c302dc9a8918e4d15af",
+  "notes": "Original script with the xlsx import / libname paths replaced by inline sample rows; all analysis steps unchanged."
+}

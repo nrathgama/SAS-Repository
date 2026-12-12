@@ -1,0 +1,153 @@
+                                                   The Jenner System             15:44 Saturday, December 12, 2026     1
+
+                                                stu_
+                                        name     id     gender    class     fund
+
+                                        Amy     A101      f         a      $12.5
+                                        Ben     A102      m         a       $8.0
+                                        Cara    A103      f         a      $15.3
+                                        Dev     A104      m         a      $10.0
+                                        Eli     A105      m         a       $6.5
+                                        Fay     A106      f         a       $9.0
+                                        Gus     B201      m         b      $11.0
+                                        Hana    B202      f         b      $14.5
+                                        Ian     B203      m         b       $7.0
+                                        Jo      B204      f         b      $13.0
+                                        Kai     B205      m         b       $5.5
+                                        Lia     B206      f         b      $10.8
+                                        Max     C301      m         c       $9.5
+                                        Nia     C302      f         c      $12.0
+                                        Oz      C303      m         c       $8.3
+                                        Pia     C304      f         c      $16.0
+                                        Quin    C305      m         c       $7.8
+                                        Ria     C306      f         c      $11.5
+                                                                           =====
+                                                                            $188
+
+                                                   The Jenner System             15:44 Saturday, December 12, 2026     2
+
+------------------------------------------------------- class=a --------------------------------------------------------
+
+                                                stu_
+                                       name      id     gender    class     fund
+
+                                       Amy      A101      f         a      12.50
+                                       Ben      A102      m         a       8.00
+                                       Cara     A103      f         a      15.25
+                                       Dev      A104      m         a      10.00
+                                       Eli      A105      m         a       6.50
+                                       Fay      A106      f         a       9.00
+                                       -----                               -----
+                                       class                        a      61.25
+
+------------------------------------------------------- class=b --------------------------------------------------------
+
+                                                stu_
+                                       name      id     gender    class     fund
+
+                                       Gus      B201      m         b      11.00
+                                       Hana     B202      f         b      14.50
+                                       Ian      B203      m         b       7.00
+                                       Jo       B204      f         b      13.00
+                                       Kai      B205      m         b       5.50
+                                       Lia      B206      f         b      10.75
+                                       -----                               -----
+                                       class                        b      61.75
+
+------------------------------------------------------- class=c --------------------------------------------------------
+
+                                                stu_
+                                       name      id     gender    class     fund
+
+                                       Max      C301      m         c        9.50
+                                       Nia      C302      f         c       12.00
+                                       Oz       C303      m         c        8.25
+                                       Pia      C304      f         c       16.00
+                                       Quin     C305      m         c        7.75
+                                       Ria      C306      f         c       11.50
+                                       -----                               ------
+                                       class                        c       65.00
+                                                                           ======
+                                                                           188.00
+
+                                                  Fund Raised by Class           15:44 Saturday, December 12, 2026     3
+
+------------------------------------------------------- class=a --------------------------------------------------------
+
+                                                      stu_
+                                 name                  id     gender    class     fund
+
+                                 Amy                  A101      f         a      12.50
+                                 Ben                  A102      m         a       8.00
+                                 Cara                 A103      f         a      15.25
+                                 Dev                  A104      m         a      10.00
+                                 Eli                  A105      m         a       6.50
+                                 Fay                  A106      f         a       9.00
+                                 -----------------                               -----
+                                 Total Fund Raised                        a      61.25
+
+------------------------------------------------------- class=b --------------------------------------------------------
+
+                                                      stu_
+                                 name                  id     gender    class     fund
+
+                                 Gus                  B201      m         b      11.00
+                                 Hana                 B202      f         b      14.50
+                                 Ian                  B203      m         b       7.00
+                                 Jo                   B204      f         b      13.00
+                                 Kai                  B205      m         b       5.50
+                                 Lia                  B206      f         b      10.75
+                                 -----------------                               -----
+                                 Total Fund Raised                        b      61.75
+
+------------------------------------------------------- class=c --------------------------------------------------------
+
+                                                         stu_
+                              name                        id     gender    class     fund
+
+                              Max                        C301      m         c        9.50
+                              Nia                        C302      f         c       12.00
+                              Oz                         C303      m         c        8.25
+                              Pia                        C304      f         c       16.00
+                              Quin                       C305      m         c        7.75
+                              Ria                        C306      f         c       11.50
+                              -----------------------                               ------
+                              Total Fund Raised                              c       65.00
+                              =======================                               ======
+                              Grand Total Fund Raised                               188.00
+
+                                       Fund Raised by Class with diff appearance                                       4
+                                                                                 15:44 Saturday, December 12, 2026
+
+                                                             stu_
+                          class                      name     id     gender    class     fund
+
+                          a                          Amy     A101      f         a       12.50
+                                                     Ben     A102      m         a        8.00
+                                                     Cara    A103      f         a       15.25
+                                                     Dev     A104      m         a       10.00
+                                                     Eli     A105      m         a        6.50
+                                                     Fay     A106      f         a        9.00
+                          -----------------------                                       ------
+                          Total Fund Raised                                      a       61.25
+
+                          b                          Gus     B201      m         b       11.00
+                                                     Hana    B202      f         b       14.50
+                                                     Ian     B203      m         b        7.00
+                                                     Jo      B204      f         b       13.00
+                                                     Kai     B205      m         b        5.50
+                                                     Lia     B206      f         b       10.75
+                          -----------------------                                       ------
+                          Total Fund Raised                                      b       61.75
+
+                          c                          Max     C301      m         c        9.50
+                                                     Nia     C302      f         c       12.00
+                                                     Oz      C303      m         c        8.25
+                                                     Pia     C304      f         c       16.00
+                                                     Quin    C305      m         c        7.75
+                                                     Ria     C306      f         c       11.50
+                          -----------------------                                       ------
+                          Total Fund Raised                                      c       65.00
+                          =======================                                       ======
+                          Grand Total Fund Raised                                       188.00
+

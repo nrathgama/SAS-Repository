@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-12T15:43:40.263683Z",
+  "_captured_run_id": "r_8fe0c31e2a674f1abd9b9e9d4a85f3bb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROCEDURE FORMAT used (Total process time):",
+    "NOTE: There were 10 observations read from the data set WORK.SCOREDATA0.",
+    "NOTE: PROCEDURE TABULATE used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,64 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for the xlsx/libname data the original reads */
+5          data FR0;
+6            length name $12 stu_id $6 gender $1 class $1;
+7            input name $ stu_id $ gender $ class $ grade fund;
+8            datalines;
+27         ;
+28         run;
+
+NOTE: The data set WORK.FR0 has 18 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29
+30         /*Making Your Reports Easy to Change using SAS Macro
+31         The macro facility enables you to create macro variables to substitute text in SAS programs.
+32         One of the major advantages of using macro variables is that it enables you to change
+33         the value of a variable in one place in your program and then have the change appear in multiple
+34         references throughout your program.
+35
+36         For detailed infromation on SAS Macro, Please refer to the section of 'SAS Macro Introduction' in
+37         my course 'SAS programming for beginners' */
+38
+39         proc sort data = fr0;
+40         by class;
+41         run;
+NOTE: There were 18 observations read from the data set WORK.FR0.
+NOTE: The data set WORK.FR0 has 18 observations and 6 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42
+43         %let data = fr0; /*use and refer user-defined macro var in programs to easily change program*/
+44
+45         proc print data = &data noobs label split='/'
+46         sumlabel="Total Fund Raised" grandtotal_label="Grand Total Fund Raised";
+47         var name stu_id gender /*class*/ fund;
+48         sum fund;
+49         by class;
+50         id class;
+51         label 	class = 'student / class'
+52         		stu_id = 'student id'
+53         		name = 'student / name'
+54         		gender = 'student / gender'
+55         		fund = 'fund / raised';
+56         title1 '4th Grade Fund Raised by Class';
+57         title2 "Produced on &SYSDATE9"; /*use automatic macro var to provide date on which the currrent SAS session started*/
+58         footnote1 'CCS Fun Run';
+59         footnote2 'SCHOOL CONFIDENTIAL INFORMATION';
+60         run;
+
+NOTE: There were 18 observations read from the data set WORK.FR0.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

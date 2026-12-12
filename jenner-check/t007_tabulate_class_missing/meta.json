@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_tabulate_class_missing",
+  "source_file": "proc tabulate_7.class_missing.sas",
+  "source_blob_sha": "c9b99115b7398c012f5ddb473faf9baf30e9d9dd",
+  "source_commit": "adb346b41c113d5412886c302dc9a8918e4d15af",
+  "notes": "Original script with the xlsx import / libname paths replaced by inline sample rows; all analysis steps unchanged."
+}

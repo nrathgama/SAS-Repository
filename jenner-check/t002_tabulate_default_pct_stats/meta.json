@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_tabulate_default_pct_stats",
+  "source_file": "proc tabulate_13.calculate % using default stats.sas",
+  "source_blob_sha": "8a93dddd7138540e050245fe6e667a23b5306267",
+  "source_commit": "adb346b41c113d5412886c302dc9a8918e4d15af",
+  "notes": "Original script with the xlsx import / libname paths replaced by inline sample rows; all analysis steps unchanged."
+}

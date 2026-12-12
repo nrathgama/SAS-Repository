@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_print_by_id_sum",
+  "source_file": "proc print_2_3.enhanced report.sas",
+  "source_blob_sha": "ad217c1df6bae62472fd177a1959d9a92e442a61",
+  "source_commit": "adb346b41c113d5412886c302dc9a8918e4d15af",
+  "notes": "First section of the original script (through the BY/ID report) with the xlsx import replaced by inline sample rows; all PROC steps unchanged."
+}

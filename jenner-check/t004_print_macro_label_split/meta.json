@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_print_macro_label_split",
+  "source_file": "proc print_5.Easy change with macros.sas",
+  "source_blob_sha": "5113876aa137204a0c7ed4201b87bbe04c8e188e",
+  "source_commit": "adb346b41c113d5412886c302dc9a8918e4d15af",
+  "notes": "Original script with the xlsx import / libname paths replaced by inline sample rows; all analysis steps unchanged."
+}
